@@ -1,0 +1,29 @@
+{
+  "slug": "feemaster-pro-ml-fees-tax-shipping-optimizer",
+  "name": "FeeMaster Pro – ML Fees, Tax & Shipping Optimizer",
+  "platform": "mercadolivre",
+  "niche": "Mercado Livre DevCenter App Store • Fee & Tax Optimization",
+  "pitch_summary": "Automates calculation of Classic vs Premium fees, Simples/NF‑L tax impact, and Mercado Envios deductions, cutting hidden costs by up to 15% and increasing net margin by an average R$ 12 k/month per seller.",
+  "price_display": "R$ 199,90/mês",
+  "actions": [
+    "compute_fee_structure",
+    "estimate_tax_liability",
+    "optimize_shipping_deduction"
+  ],
+  "sample_payload": {
+    "listing_type": "premium",
+    "price": 199.9,
+    "category_id": "MLB1234",
+    "tax_regime": "Simples",
+    "shipping_option": "full",
+    "units_sold_last_month": 350,
+    "has_promotion": false
+  },
+  "scopes": [
+    "items",
+    "orders",
+    "shipping",
+    "account"
+  ],
+  "payment_url": "https://buy.stripe.com/5kQ6oJ7c54pY0hK33R9N12V"
+}
